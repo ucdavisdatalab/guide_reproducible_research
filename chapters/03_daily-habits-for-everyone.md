@@ -603,7 +603,7 @@ you'll need to re-run an old experiment or hit a dead end on a particular line
 of investigation.
 
 Many different version control systems exist, but a [recent StackOverflow
-survey][so-vcs-survey] found that about 93% of developers use [Git][], an
+survey][so-vcs-survey] found that about 93% of developers use [Git][Git], an
 open-source distributed version control system. "Distributed" means that Git is
 flexible about where you store your code; there can be copies of the code on
 your laptop, on a private server, on a hosting service like [GitHub][], and on
@@ -613,6 +613,7 @@ recommends that you do too.
 
 [so-vcs-survey]: https://stackoverflow.blog/2023/01/09/beyond-git-the-other-version-control-systems-developers-use/
 [Git]: https://git-scm.com/
+[GitHub]: https://github.com/
 
 :::{note}
 Git and other version control software can manage versions of all file types.
