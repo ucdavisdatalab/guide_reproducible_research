@@ -440,6 +440,7 @@ See DataLab's [README, Write Me! workshop reader][datalab-readme] for
 suggestions about how to create workflow diagrams.
 :::
 
+[datalab-readme]: https://ucdavisdatalab.github.io/workshop_how-to-data-documentation/#workflow-diagrams
 
 ### Document the Code
 
@@ -659,7 +660,7 @@ using a version control system, we recommend using it to track changes to the
 environment description file.
 
 :::{seealso}
-See DataLab's [Setting Up Software][datalab-pixi] workshop reader for a
+See DataLab's [Installing Software][datalab-pixi] workshop reader for a
 detailed introduction to Pixi.
 
 If you exclusively use R and prefer to use an environment manager developed
@@ -668,6 +669,7 @@ specifically for R, check out the [renv][] package.
 If you prefer to use the original conda, instead see DataLab's [Making Python
 Projects & Environments Reproducible][datalab-conda] workshop reader.
 
+[datalab-pixi]: https://ucdavisdatalab.github.io/workshop_research_computing/chapters/installing-software/
 [renv]: https://rstudio.github.io/renv/
 [datalab-conda]: https://ucdavisdatalab.github.io/workshop_intermediate_python/chapters/retired/reproducible.html
 :::
