@@ -79,6 +79,7 @@ projects. However, most work equally well for keeping track of work in
 computational research projects. Services such as [GitHub][], [GitLab][], and
 [Tangled][] provide issue tracking.
 
+[GitLab]: https://gitlab.com/
 [Tangled]: https://tangled.org/
 
 :::{seealso}
@@ -613,6 +614,7 @@ recommends that you do too.
 
 [so-vcs-survey]: https://stackoverflow.blog/2023/01/09/beyond-git-the-other-version-control-systems-developers-use/
 [Git]: https://git-scm.com/
+[GitHub]: https://github.com/
 
 :::{note}
 Git and other version control software can manage versions of all file types.
