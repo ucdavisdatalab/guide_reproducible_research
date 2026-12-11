@@ -79,6 +79,7 @@ projects. However, most work equally well for keeping track of work in
 computational research projects. Services such as [GitHub][], [GitLab][], and
 [Tangled][] provide issue tracking.
 
+[GitLab]: https://gitlab.com/
 [Tangled]: https://tangled.org/
 
 :::{seealso}
@@ -603,7 +604,7 @@ you'll need to re-run an old experiment or hit a dead end on a particular line
 of investigation.
 
 Many different version control systems exist, but a [recent StackOverflow
-survey][so-vcs-survey] found that about 93% of developers use [Git][Git], an
+survey][so-vcs-survey] found that about 93% of developers use [Git][], an
 open-source distributed version control system. "Distributed" means that Git is
 flexible about where you store your code; there can be copies of the code on
 your laptop, on a private server, on a hosting service like [GitHub][], and on

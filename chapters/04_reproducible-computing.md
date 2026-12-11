@@ -660,8 +660,8 @@ using a version control system, we recommend using it to track changes to the
 environment description file.
 
 :::{seealso}
-See DataLab's [Installing Software][datalab-pixi] workshop reader for a
-detailed introduction to Pixi.
+See DataLab's [Installing Software with Pixi][datalab-pixi] workshop reader for
+a detailed introduction to Pixi.
 
 If you exclusively use R and prefer to use an environment manager developed
 specifically for R, check out the [renv][] package.
@@ -876,8 +876,6 @@ runners and build systems also exist.
 :::{seealso}
 See DataLab's [Installing Software with Pixi workshop reader][datalab-pixi] for
 an introduction to Pixi.
-
-[datalab-pixi]: https://ucdavisdatalab.github.io/workshop_research_computing/chapters/installing-software/
 
 See DataLab's and DIB Lab's [Automating Your Analyses with the Snakemake
 Workflow System workshop reader][datalab-snakemake] for an introduction to
